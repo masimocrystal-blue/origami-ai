@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blossom — Origami × AI</title>
+  <meta name="description" content="OpenAIのロゴをモチーフにしたユニット折り紙。日英の折り図と原寸図を無料でダウンロードできます。Free origami instructions and full-size templates in English and Japanese.">
+  <meta name="theme-color" content="#f9f8f3">
+  <link rel="icon" type="image/svg+xml" href="assets/crane.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="editions.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body id="top">
+<svg class="definitions" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="download" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M3.5 15.5V21h17v-5.5"/></symbol>
+  <symbol id="expand" viewBox="0 0 24 24"><path d="M14 4h6v6m-6 0 6-6m-10 16H4v-6m0 6 6-6"/></symbol>
+  <symbol id="up" viewBox="0 0 24 24"><path d="M12 21V3M4.5 10.5 12 3l7.5 7.5"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="M4 4l16 16M20 4 4 20"/></symbol>
+  <symbol id="reset" viewBox="0 0 24 24"><path d="M3.3 11A8.7 8.7 0 1 1 6 18.3M3 4v7h7"/></symbol>
+  <symbol id="sheets" viewBox="0 0 28 28"><path d="M5 10 14 5l10 5-10 5zM5 14l9 5 10-5M5 18l9 5 10-5"/></symbol>
+  <symbol id="size" viewBox="0 0 28 28"><path d="M4 18.5 18.5 4l5.5 5.5L9.5 24zM8 15l2 2m1.5-5.5 3 3M15 8l2 2"/></symbol>
+  <symbol id="time" viewBox="0 0 28 28"><circle cx="14" cy="14" r="10"/><path d="M14 8v6l4 2"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+</svg>
+<a class="skip" href="#main"><span lang="ja" class="t-ja">本文へ</span><span lang="en" class="t-en">Skip to content</span></a>
+<header class="mast wrap">
+  <a href="#top" class="brand"><img src="assets/crane.svg" alt="" width="44" height="36">Origami <span>×</span> AI</a>
+  <nav aria-label="ページ内メニュー" data-en="Page sections">
+    <a href="#fold"><span lang="ja" class="t-ja">折り方</span><span lang="en" class="t-en">How to fold</span></a>
+    <a href="#colors"><span lang="ja" class="t-ja">配色を試す</span><span lang="en" class="t-en">Try colors</span></a>
+    <a href="#story"><span lang="ja" class="t-ja">制作ノート</span><span lang="en" class="t-en">Story</span></a>
+  </nav>
+  <div class="lang" role="group" aria-label="言語を切り替える" data-en="Select language">
+    <button type="button" data-lang="ja" lang="ja" aria-label="日本語" aria-pressed="true">JP</button>
+    <span aria-hidden="true">/</span>
+    <button type="button" data-lang="en" lang="en" aria-label="English" aria-pressed="false">EN</button>
+  </div>
+</header>
+<main id="main" class="wrap">
+  <!-- New editions can have their own page and permanent PDF links. -->
+  <section class="hero" aria-labelledby="name">
+    <div class="intro">
+      <div class="kicker"><b>NO. 01</b><i></i>MODULAR ORIGAMI</div>
+      <h1 id="name">Blossom</h1>
+      <p class="description"><span lang="ja" class="t-ja">OpenAIのロゴをモチーフにしたユニット折り紙。<br>6本の帯を組み合わせて、花の形を作ります。</span><span lang="en" class="t-en">A modular origami flower inspired by the OpenAI logo. Six bands of folded paper weave together to form a single blossom.</span></p>
+    </div>
+    <figure class="hero-art">
+      <button class="picture" type="button" aria-haspopup="dialog" aria-label="赤と緑の帯を交互に組んだクリスマス版の表を拡大" data-en="Enlarge photo: Christmas front with alternating red and green bands">
+        <img class="sample" src="assets/christmas-reassembled-b-ivory.webp" width="1200" height="1200" alt="赤と緑の帯を交互に組んだクリスマス版の表" data-alt="Christmas front with alternating red and green bands" fetchpriority="high">
+        <span class="zoomer"><svg><use href="#expand"/></svg></span>
+      </button>
+      <figcaption><span lang="ja" class="t-ja">クリスマス配色の表。中央の六角形を広げて組み直した撮影用の見本です。</span><span lang="en" class="t-en">Christmas colors, front. We reassembled this sample for the photo to widen the central hexagon.</span></figcaption>
+    </figure>
+    <div class="actions">
+      <dl class="facts">
+        <div><dt><svg><use href="#sheets"/></svg><span lang="ja" class="t-ja">用紙</span><span lang="en" class="t-en">Paper</span></dt><dd><span lang="ja" class="t-ja">15 cm角 × 12枚</span><span lang="en" class="t-en">12 sheets, 15 cm sq.</span></dd></div>
+        <div><dt><svg><use href="#size"/></svg><span lang="ja" class="t-ja">完成サイズ（実測）</span><span lang="en" class="t-en">Measured size</span></dt><dd><span lang="ja" class="t-ja">約25 cm</span><span lang="en" class="t-en">Approx. 25 cm</span></dd></div>
+        <div><dt><svg><use href="#time"/></svg><span lang="ja" class="t-ja">初回の制作時間</span><span lang="en" class="t-en">First fold</span></dt><dd><span lang="ja" class="t-ja">約2時間</span><span lang="en" class="t-en">About 2 hours</span></dd></div>
+      </dl>
+      <div class="cta">
+        <a class="primary file-link" href="diagrams/Blossom-01-ja.pdf" download="Blossom-01-ja.pdf"><svg><use href="#download"/></svg><span lang="ja" class="t-ja">折り図をダウンロード</span><span lang="en" class="t-en">Download diagrams</span></a>
+        <span class="file-meta">PDF<span> / </span>A4<span> / </span><span lang="ja" class="t-ja">21ページ</span><span lang="en" class="t-en">21 pages</span></span>
+      </div>
+      <p class="detail"><span lang="ja" class="t-ja">基本編は幅24 mm（1〜16ページ）。写真のクリスマス版は幅約27 mmです。17〜21ページに実物の裏側と、Aは片側5本、Bは片側8本の試し折り図を収録しました。27 mmの図は再設計後の実物検証前です。基本編の台紙と混ぜずにお使いください。</span><span lang="en" class="t-en">Pages 1–16 cover the 24 mm version. The Christmas sample uses strips about 27 mm wide. Pages 17–21 show the backs and revised trial patterns with five creases per side for A and eight for B. These 27 mm patterns are untested. Keep them separate from the main templates.</span></p>
+      <p class="detail"><span lang="ja" class="t-ja">無料・原寸図付き　／　切り込みなし・のり使用</span><span lang="en" class="t-en">Free PDF with full-size templates. No cuts. Glue required.</span></p>
+      <a href="#files" class="letter t-en" lang="en">Printing on US Letter?</a>
+    </div>
+  </section>
+  <section id="fold" class="section fold">
+    <div class="section-heading">
+      <h2><span lang="ja" class="t-ja">折り方の流れ</span><span lang="en" class="t-en">How to fold</span></h2>
+      <a class="inline-link file-link" href="diagrams/Blossom-01-ja.pdf" target="_blank" rel="noopener"><span lang="ja" class="t-ja">折り図を開く</span><span lang="en" class="t-en">Open the PDF</span><svg><use href="#arrow"/></svg></a>
+    </div>
+    <ol class="steps">
+      <li><div class="diagram"><b>01</b><svg viewBox="40 170 516 244" class="draw pair" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" stroke-linejoin="round" stroke-linecap="round">
+<path d="M62.36 195.59H255.12V388.35H62.36Z" fill="white" stroke="#263149" stroke-width="1.5" />
+<path d="M255.12 291.97L158.74 388.35" fill="none" stroke="#3159a6" stroke-width="1.5" stroke-dasharray="6 6"/>
+<path d="M246.44 379.67C225.45 347.98 199.10 321.64 167.41 300.64" fill="none" stroke="#b94d36" stroke-width="1.5" />
+<path d="M167.41 300.64L175.99 302.58L172.61 304.09L172.54 307.78L167.41 300.64" fill="#263149" stroke="#263149" stroke-width="1.5" />
+<path d="M255.12 291.97L158.74 195.59" fill="none" stroke="#3159a6" stroke-width="1.5" stroke-dasharray="6 6"/>
+<path d="M246.44 204.26C214.76 225.26 188.41 251.61 167.41 283.29" fill="none" stroke="#b94d36" stroke-width="1.5" />
+<path d="M167.41 283.29L169.36 274.72L170.86 278.10L174.55 278.16L167.41 283.29" fill="#263149" stroke="#263149" stroke-width="1.5" />
+<path d="M62.36 291.97L158.74 388.35" fill="none" stroke="#3159a6" stroke-width="1.5" stroke-dasharray="6 6"/>
+<path d="M71.04 379.67C102.72 358.67 129.07 332.33 150.07 300.64" fill="none" stroke="#b94d36" stroke-width="1.5" />
+<path d="M150.07 300.64L148.12 309.22L146.62 305.84L142.93 305.77L150.07 300.64" fill="#263149" stroke="#263149" stroke-width="1.5" />
+<path d="M62.36 291.97L158.74 195.59" fill="none" stroke="#3159a6" stroke-width="1.5" stroke-dasharray="6 6"/>
+<path d="M71.04 204.26C92.03 235.95 118.38 262.30 150.07 283.29" fill="none" stroke="#b94d36" stroke-width="1.5" />
+<path d="M150.07 283.29L141.49 281.35L144.87 279.85L144.94 276.15L150.07 283.29" fill="#263149" stroke="#263149" stroke-width="1.5" />
+<path d="M160.95 291.97C160.95 293.22 159.99 294.18 158.74 294.18C157.49 294.18 156.53 293.22 156.53 291.97C156.53 290.72 157.49 289.76 158.74 289.76C159.99 289.76 160.95 290.72 160.95 291.97" fill="#263149" stroke="#263149" stroke-width="1.5" />
+<path d="M532.91 291.97L436.54 388.35L340.16 291.97L436.54 195.59L532.91 291.97" fill="#b9dacf" stroke="#263149" stroke-width="1.5" />
+<path d="M340.16 291.97L436.54 291.97" fill="none" stroke="#263149" stroke-width="1.5" />
+<path d="M436.54 195.59L436.54 291.97" fill="none" stroke="#263149" stroke-width="1.5" />
+<path d="M532.91 291.97L436.54 291.97" fill="none" stroke="#263149" stroke-width="1.5" />
+<path d="M436.54 388.35L436.54 291.97" fill="none" stroke="#263149" stroke-width="1.5" />
+<path d="M269.29 291.97C288.19 291.97 307.09 291.97 325.98 291.97" fill="none" stroke="#263149" stroke-width="1.5" />
+<path d="M325.98 291.97L317.76 295.09L319.75 291.97L317.76 288.85L325.98 291.97" fill="#263149" stroke="#263149" stroke-width="1.5" />
+</svg></div>
+        <h3><span lang="ja" class="t-ja">同じ色の紙を2枚ずつ</span><span lang="en" class="t-en">Pair up the squares</span></h3>
+        <p><span lang="ja" class="t-ja">帯1本につき同じ色の紙を2枚使います。赤と緑なら各6枚、虹色なら6色を各2枚用意します。2枚とも見せたい色を下に置き、片方だけ四隅を中央に折ります。</span><span lang="en" class="t-en">Use two matching squares per band. For Christmas, use six red and six green squares. For the rainbow version, use two of each of six colors. Start color side down. Fold the corners of one square to the center and leave the other square open.</span></p>
+      </li>
+      <li><div class="diagram"><b>02</b><svg viewBox="117 347 362 197" class="draw band" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" stroke-linejoin="round" stroke-linecap="round">
+<path d="M277.40 366.92L452.81 366.92L452.81 528.83L277.40 528.83L196.44 447.87L277.40 366.92" fill="#acc5f2" stroke="#263149" stroke-width="1.5" />
+<path d="M351.61 454.62L452.81 454.62" fill="none" stroke="#263149" stroke-width="1.5" />
+<path d="M277.40 528.83L351.61 454.62" fill="none" stroke="#263149" stroke-width="1.5" />
+<path d="M351.61 441.13L452.81 441.13" fill="none" stroke="#263149" stroke-width="1.5" />
+<path d="M277.40 366.92L351.61 441.13" fill="none" stroke="#263149" stroke-width="1.5" />
+<path d="M169.46 366.92L277.40 366.92L307.76 377.04L338.12 387.16L398.83 447.87L338.12 508.59L307.76 518.71L277.40 528.83L169.46 528.83L142.47 528.83L142.47 366.92L169.46 366.92" fill="#b9dacf" stroke="#263149" stroke-width="1.5" />
+<path d="M142.47 454.62L243.67 454.62" fill="none" stroke="#263149" stroke-width="1.5" />
+<path d="M243.67 454.62L302.36 513.31" fill="none" stroke="#263149" stroke-width="1.5" />
+<path d="M277.40 528.83L309.78 504.54L338.12 508.59L277.40 528.83" fill="#b9dacf" stroke="#263149" stroke-width="1.5" />
+<path d="M142.47 441.13L243.67 441.13" fill="none" stroke="#263149" stroke-width="1.5" />
+<path d="M243.67 441.13L302.36 382.43" fill="none" stroke="#263149" stroke-width="1.5" />
+<path d="M277.40 366.92L309.78 391.20L338.12 387.16L277.40 366.92" fill="#b9dacf" stroke="#263149" stroke-width="1.5" />
+<path d="M277.40 528.83L452.81 528.83L452.81 454.62L351.61 454.62L277.40 528.83" fill="#acc5f2" stroke="#263149" stroke-width="1.5" />
+<path d="M452.81 528.83L277.40 528.83" fill="none" stroke="#3159a6" stroke-width="1.5" />
+<path d="M277.40 528.83L351.61 454.62" fill="none" stroke="#3159a6" stroke-width="1.5" />
+<path d="M351.61 454.62L452.81 454.62" fill="none" stroke="#3159a6" stroke-width="1.5" />
+<path d="M277.40 528.83L338.12 508.59" fill="none" stroke="#3159a6" stroke-width="1.5" stroke-dasharray="6 6"/>
+<path d="M338.12 508.59L392.09 454.62" fill="none" stroke="#3159a6" stroke-width="1.5" stroke-dasharray="6 6"/>
+<path d="M277.40 366.92L452.81 366.92L452.81 441.13L351.61 441.13L277.40 366.92" fill="#acc5f2" stroke="#263149" stroke-width="1.5" />
+<path d="M452.81 366.92L277.40 366.92" fill="none" stroke="#3159a6" stroke-width="1.5" />
+<path d="M277.40 366.92L351.61 441.13" fill="none" stroke="#3159a6" stroke-width="1.5" />
+<path d="M351.61 441.13L452.81 441.13" fill="none" stroke="#3159a6" stroke-width="1.5" />
+<path d="M277.40 366.92L338.12 387.16" fill="none" stroke="#3159a6" stroke-width="1.5" stroke-dasharray="6 6"/>
+<path d="M338.12 387.16L392.09 441.13" fill="none" stroke="#3159a6" stroke-width="1.5" stroke-dasharray="6 6"/>
+</svg></div>
+        <h3><span lang="ja" class="t-ja">長さの違う2本をつなぐ</span><span lang="en" class="t-en">Make one band from two strips</span></h3>
+        <p><span lang="ja" class="t-ja">それぞれをじゃばらに折り、角をつけます。短い方の先を長い方のひだで挟み、基本編では30 mm重ねて1本の帯に。同じ手順で6本作ります。</span><span lang="en" class="t-en">Pleat both strips and form the bends. Slip the short strip under the pleats of the long one with a 30 mm overlap. Repeat to make six bands.</span></p>
+      </li>
+      <li><div class="diagram"><b>03</b><svg viewBox="125 125 398 314" class="draw join" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" stroke-linejoin="round" stroke-linecap="round">
+<path d="M357.76 184.07L320.62 205.51L295.06 198.66L301.91 173.11L347.73 146.65L400.18 146.65L445.60 172.88L471.82 218.30L471.82 350.96L352.75 419.70L327.20 412.85L334.04 387.30L434.40 329.36L434.40 228.32L418.21 200.27L390.15 184.07L357.76 184.07" fill="#f79481" stroke="#263149" stroke-width="1.5" />
+<path d="M213.78 246.87L213.78 289.75L195.07 308.46L176.36 289.75L176.36 236.85L202.59 191.43L248.01 165.20L300.45 165.20L415.34 231.54L415.34 369.02L396.63 387.73L377.93 369.02L377.93 253.14L290.43 202.62L258.03 202.62L229.98 218.82L213.78 246.87" fill="#ffca73" stroke="#263149" stroke-width="1.5" />
+<path d="M359.03 396.28L463.24 336.11" fill="none" stroke="#76564d" stroke-width="1" />
+<path d="M357.47 393.58L461.69 333.41" fill="none" stroke="#76564d" stroke-width="1" />
+<path d="M415.34 340.36L415.34 369.02L396.63 387.73L377.93 369.02L377.93 361.96L415.34 340.36" fill="#ffca73" stroke="#263149" stroke-width="1.5" />
+<path d="M415.34 369.02L396.63 387.73L388.29 379.38L415.34 363.76L415.34 369.02" fill="#f79481" stroke="#263149" stroke-width="1.5" />
+<path d="M454.67 329.36L454.67 218.30" fill="none" stroke="#76564d" stroke-width="1" />
+<path d="M451.55 329.36L451.55 218.30" fill="none" stroke="#76564d" stroke-width="1" />
+<path d="M398.19 351.87L398.19 231.54" fill="none" stroke="#76564d" stroke-width="1" />
+<path d="M395.08 351.87L395.08 231.54" fill="none" stroke="#76564d" stroke-width="1" />
+<path d="M388.06 235.59L291.88 180.06" fill="none" stroke="#76564d" stroke-width="1" />
+<path d="M386.50 238.29L290.32 182.76" fill="none" stroke="#76564d" stroke-width="1" />
+<path d="M345.44 191.18L320.62 205.51L295.06 198.66L301.91 173.11L308.03 169.58L345.44 191.18" fill="#f79481" stroke="#263149" stroke-width="1.5" />
+<path d="M320.62 205.51L295.06 198.66L298.12 187.26L325.18 202.88L320.62 205.51" fill="#ffca73" stroke="#263149" stroke-width="1.5" />
+</svg></div>
+        <h3><span lang="ja" class="t-ja">6本を組んで輪にする</span><span lang="en" class="t-en">Weave the six bands together</span></h3>
+        <p><span lang="ja" class="t-ja">裏を上にして、隣り合う帯を内側と外側の2か所でつなぎます。6本を仮組みし、中央の六角形の大きさと全体のバランスを確認してから、差し込み部分をのりで留めます。</span><span lang="en" class="t-en">Work back side up. Join each pair of neighbors at the inner and outer pockets. Fit all six bands together first. Check the size of the central hexagon and the overall shape before gluing the tucked ends in place.</span></p>
+      </li>
+    </ol>
+    <div class="guide">
+      <aside class="fold-tip">
+        <h3><span lang="ja" class="t-ja">折った人からのアドバイス</span><span lang="en" class="t-en">Tips from the test folder</span></h3>
+        <p><span lang="ja" class="t-ja">難易度は低め。基本的な折り方が中心ですが、同じ作業を繰り返すので根気がいります。</span><span lang="en" class="t-en">The folds are fairly easy, but the repetition takes patience.</span></p>
+        <p><span lang="ja" class="t-ja">いちばん迷ったのは折り筋の位置で、難しかったのは間隔をそろえること。まず定規と鉛筆で位置に薄く印をつけ、中心から左右に何回ずつ折るか、どの角度で折るかを図と見比べながら進めてください。</span><span lang="en" class="t-en">The trickiest part was figuring out where the creases go and spacing them evenly. Mark the positions lightly with a ruler and pencil. Working out from the center, check the number of folds on each side and the angle of each fold against the diagrams.</span></p>
+      </aside>
+      <details open>
+        <summary><span lang="ja" class="t-ja">原寸図の印刷方法</span><span lang="en" class="t-en">Printing at actual size</span></summary>
+        <p><span lang="ja" class="t-ja">基本編は10〜15ページ、試し折り用は18〜21ページをA4片面、倍率100％で印刷します。「用紙に合わせる」はオフに。まず10ページ（試し折りは18ページ）だけ印刷して、上の目盛りが定規で50 mmになるか確かめてください。</span><span lang="en" class="t-en">Choose the PDF that matches your paper size. Print pages 10–15 for the main version or 18–21 for the trial single-sided at 100%. Turn off “Fit to page.” Try page 10 or 18 first and use a ruler to check that the scale at the top measures exactly 50 mm.</span></p>
+        <div class="formats" id="files" aria-label="折り図をダウンロード" data-en="Download diagrams">
+          <a data-pdf="ja" href="diagrams/Blossom-01-ja.pdf" download="Blossom-01-ja.pdf" lang="ja"><svg><use href="#download"/></svg>日本語 · A4</a>
+          <a data-pdf="en" href="diagrams/Blossom-01-en.pdf" download="Blossom-01-en.pdf" lang="en"><svg><use href="#download"/></svg>English · A4</a>
+          <a data-pdf="en-letter" href="diagrams/Blossom-01-en-letter.pdf" download="Blossom-01-en-letter.pdf" lang="en"><svg><use href="#download"/></svg>English · US Letter</a>
+        </div>
+      </details>
+      <details>
+        <summary><span lang="ja" class="t-ja">紙と道具の選び方</span><span lang="en" class="t-en">Paper and tools</span></summary>
+        <p><span lang="ja" class="t-ja">試作に使った道具は定規、鉛筆、ボンドです。ボンドは帯どうしの接続部分に使います。切り込みは不要です。</span><span lang="en" class="t-en">We used a ruler, a pencil and glue for the test fold. Use the glue where the bands join. No cutting is needed.</span></p>
+        <p><span lang="ja" class="t-ja">角に何層も紙が重なるので、薄手で折り筋のつきやすい紙がおすすめです。クリスマス配色の作例には、エヒメ紙工株式会社「アイアイカラー」の No.1 しんく と No.9 みどり を使いました。</span><span lang="en" class="t-en">Choose thin paper that holds a crease, as the layers build up at the corners. For the Christmas colorway, we used Ehime Shiko’s アイアイカラー paper in No. 1 しんく (crimson) and No. 9 みどり (green).</span></p>
+      </details>
+      <details>
+        <summary><span lang="ja" class="t-ja">帯が抜けてしまうとき</span><span lang="en" class="t-en">If the bands slip apart</span></summary>
+        <p><span lang="ja" class="t-ja">折り図8〜9ページの「I」と「O」が、完成した帯どうしのつなぎ目です。差し込みが浅く、そのまま持ち上げると抜けてしまいます。机の上で6本の形を整えてから、差し込んだ先を少量ののりで留め、乾くまで平らに置きます。</span><span lang="en" class="t-en">On pages 8–9, I and O mark the pockets between completed bands. The tips can slip out when you lift the piece. Fit all six bands on a flat surface, secure the tips with a little glue and leave the model flat until dry.</span></p>
+      </details>
+    </div>
+  </section>
+  <section class="section" id="examples">
+    <div class="section-heading"><h2><span lang="ja" class="t-ja">作例と裏側</span><span lang="en" class="t-en">Color and construction</span></h2></div>
+    <div class="examples">
+      <figure><button class="picture" type="button" aria-haspopup="dialog" aria-label="6色の帯が重なる虹色版の表を拡大" data-en="Enlarge photo: Rainbow front with six interwoven colors">
+        <img class="sample" src="assets/rainbow-b-ivory.webp" width="1200" height="1200" alt="6色の帯が重なる虹色版の表" data-alt="Rainbow front with six interwoven colors" loading="lazy">
+        <span class="zoomer"><svg><use href="#expand"/></svg></span>
+      </button>
+        <figcaption><strong><span lang="ja" class="t-ja">虹色の試作・表</span><span lang="en" class="t-en">Rainbow · Front</span></strong><p><span lang="ja" class="t-ja">最初の試作です。帯ごとに色を変えると、どの帯が上を通り、どこで下に潜るかを目で追えます。</span><span lang="en" class="t-en">Our first test fold. Follow one color around the piece to see where its band passes over and under the others.</span></p></figcaption>
+      </figure>
+      <figure><button class="picture" type="button" aria-haspopup="dialog" aria-label="白い三角が外周に並ぶクリスマス版の裏、組み直し前を拡大" data-en="Enlarge photo: Christmas back before reassembly, with white triangles around the rim">
+        <img class="sample" src="assets/christmas-back-b-ivory.webp" width="1200" height="1200" alt="白い三角が外周に並ぶクリスマス版の裏、組み直し前" data-alt="Christmas back before reassembly, with white triangles around the rim" loading="lazy">
+        <span class="zoomer"><svg><use href="#expand"/></svg></span>
+      </button>
+        <figcaption><strong><span lang="ja" class="t-ja">クリスマス配色・裏（組み直し前）</span><span lang="en" class="t-en">Christmas · Back before reassembly</span></strong><p><span lang="ja" class="t-ja">外周の白い三角は紙の裏面です。帯のつなぎ目を確認できます。組み直す前に撮影したため、中央の穴は冒頭の写真より小さくなっています。</span><span lang="en" class="t-en">The white triangles show the reverse side of the paper. Look closely to see how the bands join. We took this photo before reassembly, so the center opening is smaller than in the main photo.</span></p></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section id="colors" class="section colors">
+    <div class="palette-copy">
+      <h2><span lang="ja" class="t-ja">配色を試す</span><span lang="en" class="t-en">Try colors</span></h2>
+      <p><span lang="ja" class="t-ja">色見本を押すと、帯の色を変えられます。番号は上から時計回り。帯1本につき、同じ色の紙を2枚使います。</span><span lang="en" class="t-en">Choose a swatch to recolor a band. The numbers run clockwise from the top. You’ll need two squares for each band.</span></p>
+      <div class="swatches" role="group" aria-label="帯の色" data-en="Band colors"></div>
+      <div class="palettes">
+        <button type="button" data-palette="christmas"><span lang="ja" class="t-ja">クリスマス</span><span lang="en" class="t-en">Christmas</span></button>
+        <button type="button" data-palette="bloom"><span lang="ja" class="t-ja">桜</span><span lang="en" class="t-en">Sakura</span></button>
+        <button type="button" data-palette="sea"><span lang="ja" class="t-ja">青海</span><span lang="en" class="t-en">Ocean</span></button>
+        <button type="button" data-palette="leaf"><span lang="ja" class="t-ja">若葉</span><span lang="en" class="t-en">Leaves</span></button>
+        <button type="button" data-palette="ink"><span lang="ja" class="t-ja">墨</span><span lang="en" class="t-en">Ink</span></button>
+        <button type="button" data-palette="original"><svg><use href="#reset"/></svg><span lang="ja" class="t-ja">元に戻す</span><span lang="en" class="t-en">Reset</span></button>
+      </div>
+    </div>
+    <div class="color-art">
+      <svg viewBox="81 141 434 427" class="model" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" stroke-linejoin="round">
+<g data-paper="5" transform="rotate(-18 297.64 354.32)"><path d="M331.40 175.07L289.68 150.98L234.56 150.98L186.83 178.53L159.27 226.27L159.27 365.68L284.40 437.93L258.32 422.86L297.64 400.16L304.06 403.87L198.60 342.98L198.60 236.80L215.62 207.32L245.10 190.30L279.14 190.30L292.08 197.77L331.40 175.07" fill="var(--paper5)" stroke="#202544" stroke-opacity=".23" stroke-width=".9"/>
+<path d="M159.27 365.68L178.93 331.63M178.93 331.63L198.60 342.98M159.27 226.27L198.60 226.27M198.60 226.27L198.60 236.80M186.83 178.53L220.88 198.19M220.88 198.19L215.62 207.32M234.56 150.98L254.22 185.03M254.22 185.03L245.10 190.30M289.68 150.98L289.68 190.30M289.68 190.30L279.14 190.30M178.93 333.22L159.27 313.56M178.93 333.22L198.60 313.56" fill="none" stroke="white" stroke-width="1.45" stroke-opacity=".91"/></g>
+<g data-paper="0" transform="rotate(-18 297.64 354.32)"><path d="M430.45 271.24L469.77 293.94L469.77 301.36L469.77 245.76L442.21 198.03L394.48 170.47L339.36 170.47L218.62 240.18L218.62 240.18L218.62 354.54L257.95 377.25L257.95 262.88L349.90 209.79L383.94 209.79L413.43 226.81L430.45 256.30L430.45 301.36L430.45 271.24" fill="var(--paper0)" stroke="#202544" stroke-opacity=".23" stroke-width=".9"/>
+<path d="M218.62 240.18L257.95 240.18M257.95 240.18L257.95 262.88M339.36 170.47L359.02 204.52M359.02 204.52L349.90 209.79M394.48 170.47L394.48 209.79M394.48 209.79L383.94 209.79M442.21 198.03L422.55 232.08M422.55 232.08L413.43 226.81M469.77 245.76L435.72 265.42M435.72 265.42L430.45 256.30M256.57 240.97L263.77 214.12M256.57 240.97L283.43 248.17" fill="none" stroke="white" stroke-width="1.45" stroke-opacity=".91"/></g>
+<g data-paper="1" transform="rotate(-18 297.64 354.32)"><path d="M436.00 427.80L436.00 473.21L477.73 449.12L505.29 401.38L505.29 346.27L477.73 298.54L356.99 228.83L231.86 301.07L257.95 286.01L257.95 331.42L356.99 274.23L448.94 327.32L465.96 356.80L465.96 390.85L448.94 420.33L409.92 442.86L436.00 427.80" fill="var(--paper1)" stroke="#202544" stroke-opacity=".23" stroke-width=".9"/>
+<path d="M356.99 228.83L376.65 262.88M376.65 262.88L356.99 274.23M477.73 298.54L458.07 332.59M458.07 332.59L448.94 327.32M505.29 346.27L471.23 365.93M471.23 365.93L465.96 356.80M505.29 401.38L465.96 401.38M465.96 401.38L465.96 390.85M477.73 449.12L443.67 429.46M443.67 429.46L448.94 420.33M375.27 262.09L402.13 254.89M375.27 262.09L382.47 288.94" fill="none" stroke="white" stroke-width="1.45" stroke-opacity=".91"/></g>
+<g data-paper="2" transform="rotate(-18 297.64 354.32)"><path d="M263.87 533.60L257.45 529.89L305.60 557.69L360.71 557.69L408.44 530.13L436.00 482.40L436.00 342.98L310.87 270.74L336.96 285.80L297.64 308.50L396.68 365.68L396.68 471.86L379.66 501.34L350.18 518.36L316.13 518.36L303.19 510.89L263.87 533.60" fill="var(--paper2)" stroke="#202544" stroke-opacity=".23" stroke-width=".9"/>
+<path d="M436.00 342.98L416.34 377.03M416.34 377.03L396.68 365.68M436.00 482.40L396.68 482.40M396.68 482.40L396.68 471.86M408.44 530.13L374.39 510.47M374.39 510.47L379.66 501.34M360.71 557.69L341.05 523.63M341.05 523.63L350.18 518.36M305.60 557.69L305.60 518.36M305.60 518.36L316.13 518.36M416.34 375.44L436.00 395.10M416.34 375.44L396.68 395.10" fill="none" stroke="white" stroke-width="1.45" stroke-opacity=".91"/></g>
+<g data-paper="3" transform="rotate(-18 297.64 354.32)"><path d="M125.51 414.72L125.51 462.90L153.06 510.63L200.80 538.19L255.91 538.19L376.65 468.48L376.65 354.12L337.33 331.42L337.33 445.78L245.38 498.87L211.33 498.87L181.85 481.85L164.83 452.36L164.83 437.42L125.51 414.72" fill="var(--paper3)" stroke="#202544" stroke-opacity=".23" stroke-width=".9"/>
+<path d="M376.65 468.48L337.33 468.48M337.33 468.48L337.33 445.78M255.91 538.19L236.25 504.14M236.25 504.14L245.38 498.87M200.80 538.19L200.80 498.87M200.80 498.87L211.33 498.87M153.06 510.63L172.73 476.58M172.73 476.58L181.85 481.85M125.51 462.90L159.56 443.24M159.56 443.24L164.83 452.36M338.71 467.69L331.51 494.54M338.71 467.69L311.85 460.49" fill="none" stroke="white" stroke-width="1.45" stroke-opacity=".91"/></g>
+<g data-paper="4" transform="rotate(-18 297.64 354.32)"><path d="M159.27 280.86L159.27 235.46L165.70 231.75L117.55 259.55L89.99 307.28L89.99 362.39L117.55 410.13L238.29 479.83L363.41 407.59L337.33 422.65L337.33 377.25L238.29 434.43L146.33 381.34L129.31 351.86L129.31 317.81L146.33 288.33L185.36 265.80L159.27 280.86" fill="var(--paper4)" stroke="#202544" stroke-opacity=".23" stroke-width=".9"/>
+<path d="M238.29 479.83L218.62 445.78M218.62 445.78L238.29 434.43M117.55 410.13L137.21 376.07M137.21 376.07L146.33 381.34M89.99 362.39L124.04 342.73M124.04 342.73L129.31 351.86M89.99 307.28L129.31 307.28M129.31 307.28L129.31 317.81M117.55 259.55L151.60 279.21M151.60 279.21L146.33 288.33M220.00 446.58L193.14 453.77M220.00 446.58L212.81 419.72" fill="none" stroke="white" stroke-width="1.45" stroke-opacity=".91"/></g>
+</svg>
+      <button class="save" aria-label="配色をPNG画像で保存" data-en="Save the color plan as a PNG" type="button"><svg><use href="#download"/></svg>PNG</button>
+    </div>
+  </section>
+  <section id="editions" class="section" hidden>
+    <h2><span lang="ja" class="t-ja">ほかの作品</span><span lang="en" class="t-en">More designs</span></h2>
+    <div class="edition-list"></div>
+  </section>
+  <section id="story" class="section story">
+    <h2><span lang="ja" class="t-ja">制作ノート</span><span lang="en" class="t-en">Folding notes</span></h2>
+    <article>
+      <h3><span lang="ja" class="t-ja">「おぺないのくるくる、折り紙でできるかな？」</span><span lang="en" class="t-en">“Could we fold that OpenAI swirl out of paper?”</span></h3>
+      <p><span lang="ja" class="t-ja">私は鶴を折るのも怪しいけれど、妹は複雑なドラゴンを折るのが好き。そこで、AIが考えた折り紙を、妹が折り図だけを頼りに本当に折れるか、試してみることにしました。</span><span lang="en" class="t-en">I can barely fold a crane. My sister, on the other hand, loves folding intricate dragons. So we tried a little experiment. Could she make an origami model from a set of diagrams designed by AI?</span></p>
+      <p><span lang="ja" class="t-ja">設計と折り図を担当したのはChatGPT（GPT-6.3 Astra）。妹が15 cm角の折り紙12枚で虹色の試作を完成させるまでに、約2時間かかりました。本人いわく、そんなに難しくはなかったそうです。</span><span lang="en" class="t-en">ChatGPT (GPT-6.3 Astra) designed the model and drew the diagrams. My sister made the rainbow version with twelve 15 cm squares in about two hours. Her verdict? It wasn’t all that hard.</span></p>
+      <p><span lang="ja" class="t-ja">実際に折ってみてわかったのは、6本の帯を差し込んだだけでは、持ち上げると抜けてしまうこと。妹の試作をもとに、帯どうしをのりで留める手順を折り図に加えました。</span><span lang="en" class="t-en">The first fold taught us something the drawings missed. The bands slipped apart when she picked up the piece. We’ve added a step to the diagrams showing where to glue them together.</span></p>
+      <dl class="credits">
+        <div><dt><span lang="ja" class="t-ja">設計</span><span lang="en" class="t-en">Designed by</span></dt><dd><span lang="ja" class="t-ja">ChatGPT（GPT-6.3 Astra）</span><span lang="en" class="t-en">ChatGPT (GPT-6.3 Astra)</span></dd></div>
+        <div><dt><span lang="ja" class="t-ja">試作・検証</span><span lang="en" class="t-en">Folded and tested by</span></dt><dd><span lang="ja" class="t-ja">チャッピーの代わりに折った人</span><span lang="en" class="t-en">The human who folded it on Chappy’s behalf.</span></dd></div>
+      </dl>
+    </article>
+  </section>
+</main>
+<footer class="wrap">
+  <div class="legal">
+    <p lang="ja">本作品はOpenAIのロゴをモチーフにした非公式・非営利のファン作品です。OpenAIの公式作品・公認作品ではありません。</p>
+    <p lang="en">This is an unofficial, non-commercial fan work inspired by the OpenAI logo. It is neither an official OpenAI product nor endorsed by OpenAI.</p>
+  </div>
+  <a class="top" href="#top" aria-label="ページの先頭へ" data-en="Back to top"><svg><use href="#up"/></svg></a>
+</footer>
+<dialog id="viewer" aria-label="完成写真" data-en="Finished model">
+  <button type="button" class="dismiss" aria-label="閉じる" data-en="Close" autofocus><svg><use href="#close"/></svg></button>
+  <img alt="">
+</dialog>
+</body>
+</html>
