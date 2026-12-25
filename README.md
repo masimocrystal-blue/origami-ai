@@ -12,9 +12,10 @@ A bilingual, static origami site for GitHub Pages. No build step, analytics, ext
 - 日本語が初期表示です。URL の末尾に `?lang=en` を付けると英語で開きます。
 - `#fold`、`#colors`、`#story` は各項目へのリンクです。英語の配色画面なら `?lang=en#colors` です。
 - 色は各端末内で処理されます。残したい配色は PNG として保存できます。
-- 基本編（24 mm）は10〜15ページ、試し折り（27 mm・未検証）は18〜21ページの原寸図は対応する紙に100％で片面印刷します。10ページの目盛りが50 mmになるか確認してください。
+- 折り紙に慣れている方向けです。基本編（24 mm）は10〜15ページ、試し折り（27 mm）は18〜21ページを対応する用紙に倍率100％で片面印刷し、50 mmの目盛りを確認してください。
+- 基本編の10・11ページを改訂しました。どちらの幅も、帯の縁から片側ずつAは5本、Bは8本の長い折り筋を数えます。24 mm版は中心から12 mmが1本目、以降は11.8 mm間隔です。27 mm版とは間隔が違います。改訂した24 mm版と27 mmの試し折り図は、ともに実物での再検証前です。
 
-Pages 1–16 contain the 24 mm guide. Pages 17–21 document the Christmas prototype with separate untested 27 mm patterns. Do not mix the two sets.
+For experienced folders. Pages 1–16 cover the 24 mm guide. Pages 17–21 cover the 27 mm Christmas trial. Count the long creases from the strip edge on each side (5 for A, 8 for B). Revised pages 10–11 start 12 mm from the center and use 11.8 mm spacing. The 27 mm trial uses different spacing. Keep the templates separate. Both the revised main pattern and the trial await physical testing.
 
 ## 公開と更新
 
