@@ -5,6 +5,27 @@ A collection of original origami designs created with AI and folded by humans.
 
 A bilingual, static origami site for GitHub Pages. No build step, analytics, external fonts or backend. The diagram downloads, typefaces and sample photographs are local files.
 
+## 更新履歴 / Changelog
+
+### 2026-12-25 · Blossom 01
+
+[改訂版をダウンロード](https://masimocrystal-blue.github.io/origami-ai/#update) · [Download the revised diagrams](https://masimocrystal-blue.github.io/origami-ai/?lang=en#update)
+
+日本語A4・英語A4・英語US Letterの折り図を更新しました。基本編（幅24 mm）の10・11ページで、長い折り筋の本数と間隔を修正しました。旧版を保存・印刷した方は、改訂版のPDFを取り直してください。
+
+| ページ / Page | 片側の本数 / Creases per side | 中心からの距離 / Distance from center (mm) |
+| --- | --- | --- |
+| 10 · A | 6 → 5 | 12, 23.8, 35.6, 47.4, 59.2 |
+| 11 · B | 9 → 8 | 12, 23.8, 35.6, 47.4, 59.2, 71, 82.8, 94.6 |
+
+- 新しい図には枠の外に番号があります。旧版の線を消すだけでは間隔が合いません。角を作る短い線も引き直し、16ページにたたんだ状態の拡大図を追加しました。
+- 難易度を「折り紙に慣れている方向け」に変更しました。改訂した24 mm版と27 mmの試し折り図は、どちらも実物での再検証前です。
+
+We updated the Japanese A4, English A4 and English US Letter PDFs. Pages 10–11 of the 24 mm guide now have one fewer long crease per side. **Please download the revised PDF** if you saved or printed the earlier version.
+
+- Look for numbers outside the outlines. The spacing and the short lines for the bends also changed, so crossing out one crease on an old printout won't work. Page 16 shows how the pleats sit when folded.
+- We now recommend this model for experienced folders. The revised 24 mm guide and the 27 mm trial both await physical testing.
+
 ## プレビュー
 
 展開したフォルダの `index.html` をブラウザで開きます。スマートフォンではブラウザのファイル閲覧機能によって JavaScript が動かないことがあります。公開用はこのフォルダ一式です。単体で配布するプレビュー用HTMLは公開用フォルダに入れません。
@@ -13,9 +34,9 @@ A bilingual, static origami site for GitHub Pages. No build step, analytics, ext
 - `#fold`、`#colors`、`#story` は各項目へのリンクです。英語の配色画面なら `?lang=en#colors` です。
 - 色は各端末内で処理されます。残したい配色は PNG として保存できます。
 - 折り紙に慣れている方向けです。基本編（24 mm）は10〜15ページ、試し折り（27 mm）は18〜21ページを対応する用紙に倍率100％で片面印刷し、50 mmの目盛りを確認してください。
-- 基本編の10・11ページを改訂しました。どちらの幅も、帯の縁から片側ずつAは5本、Bは8本の長い折り筋を数えます。24 mm版は中心から12 mmが1本目、以降は11.8 mm間隔です。27 mm版とは間隔が違います。改訂した24 mm版と27 mmの試し折り図は、ともに実物での再検証前です。
+- どちらの幅も、帯の縁から片側ずつAは5本、Bは8本の長い折り筋を数えます。24 mm版と27 mm版では折り筋の間隔が違うので、別々にお使いください。
 
-For experienced folders. Pages 1–16 cover the 24 mm guide. Pages 17–21 cover the 27 mm Christmas trial. Count the long creases from the strip edge on each side (5 for A, 8 for B). Revised pages 10–11 start 12 mm from the center and use 11.8 mm spacing. The 27 mm trial uses different spacing. Keep the templates separate. Both the revised main pattern and the trial await physical testing.
+For experienced folders. Print pages 10–15 for the 24 mm guide or pages 18–21 for the 27 mm trial. Print single-sided at 100% and check the 50 mm scale. Keep the two sets of templates separate.
 
 ## 公開と更新
 

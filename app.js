@@ -8,7 +8,7 @@
   const pdf = Object.fromEntries(["ja", "en", "en-letter"].map(lang => {
     const name = "Blossom-01-" + lang + ".pdf";
     const content = document.getElementById("pdf-" + lang);
-    let url = "diagrams/" + name;
+    let url = one(`[data-pdf="${lang}"]`)?.getAttribute("href") || "diagrams/" + name;
     if (content) {
       const bytes = Uint8Array.from(atob(content.textContent.trim()), c => c.charCodeAt(0));
       url = URL.createObjectURL(new Blob([bytes], {type: "application/pdf"}));
